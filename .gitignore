@@ -1,0 +1,20 @@
+# Muhit sirlari
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Vaqtinchalik prezentatsiya fayllari
+tmp_presentations/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
